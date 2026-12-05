@@ -13,7 +13,7 @@ const bookmarks = [
     {
         id: 4,
         title: 'music-download',
-        url: 'http://lydn.qzz.io:38349/music/',
+        url: 'https://zilingwj.github.io/music/',
         desc: '音乐批量搜索下载工具',
         icon: '<img src="https://zilingwj.github.io/icon/icon.png"></img>',
         category: 'music',
@@ -229,7 +229,7 @@ const bookmarks = [
             {
         id: 17,
         title: '灵云语音聊天',
-        url: 'https://zilingwj.github.io/sky/',
+        url: 'https://lydn.qzz.io:72/sky/',
         desc: '网页语音聊天室',
         icon: '<img src="https://zilingwj.github.io/icon/sky.png"></img>',
         category: 'soft',
