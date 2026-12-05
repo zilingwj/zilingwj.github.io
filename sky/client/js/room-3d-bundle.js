@@ -1154,7 +1154,7 @@ function leaveRoom() {
 }
 
 function goBack() {
-  const lobby = 'https://zilingwj.github.io/sky/';
+  const lobby = 'https://lydn.qzz.io:72/sky/';
   if (document.referrer) {
     window.history.back();
     setTimeout(() => { window.location.href = lobby; }, 1000);
