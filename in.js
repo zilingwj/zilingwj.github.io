@@ -1,7 +1,7 @@
         const siteMap = {
             sky: 'https://lydn.qzz.io:72/sky/',
-            lx: 'https://zilingwj.github.io/music/#',
-            mdl: 'https://zilingwj.github.io/music/',
+            lx: 'https://lydn.qzz.io:72/music/#',
+            mdl: 'https://lydn.qzz.io:72/music/',
             luy: 'https://zilingwj.github.io/tools/luyin.html',
             lux: 'https://zilingwj.github.io/tools/luxiang.html',
             sz: 'https://zilingwj.github.io/tools/ai.html',
