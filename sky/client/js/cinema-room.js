@@ -49,7 +49,7 @@ window.roomInfo = {};
 window.roomMediaLock = null;
 window.seats = [];
 
-const LOBBY_URL = 'https://zilingwj.github.io/sky/';
+const LOBBY_URL = 'https://lydn.qzz.io:72/sky/';
 
 /* ==================== 工具函数 ==================== */
 function send(msg) {
