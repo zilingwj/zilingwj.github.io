@@ -1505,7 +1505,7 @@ function connectWebSocket() {
           try { window._isLeaving = true; window._isSoftRefreshing = true; } catch (e) { /* ignore */ }
           try { send({ type: 'leave' }); } catch (e) { /* ignore */ }
           try { if (ws) ws.close(1000); } catch (e) { /* ignore */ }
-          setTimeout(() => { window.location.replace('https://zilingwj.github.io/sky/'); }, 300);
+          setTimeout(() => { window.location.replace('https://lydn.qzz.io:72/sky/'); }, 300);
         };
         if (window.SkyAlert && SkyAlert.show) {
           SkyAlert.show('房间类型已变更为「' + typeName + '」，请重新进入房间。', '房间类型已变更').then(backToLobby);
@@ -1912,7 +1912,7 @@ function connectWebSocket() {
       case 'force_kick':
         // 被管理员踢出房间
         SkyAlert.show('你已被管理员移出房间', '提示').then(() => {
-          location.href = 'https://zilingwj.github.io/sky/';
+          location.href = 'https://lydn.qzz.io:72/sky/';
         });
         break;
 
@@ -2065,11 +2065,11 @@ function connectWebSocket() {
         // 进房出错（房间不存在/已满/被封等），立即关闭加载动画
         if (window.SkyLoading) window.SkyLoading.hide(true);
         if (msg.code === 'ROOM_BANNED') {
-          SkyAlert.show(msg.message, '提示').then(() => { location.href = 'https://zilingwj.github.io/sky/'; });
+          SkyAlert.show(msg.message, '提示').then(() => { location.href = 'https://lydn.qzz.io:72/sky/'; });
           break;
         }
         if (msg.code === 'ROOM_NOT_FOUND') {
-          SkyAlert.show(msg.message || '房间不存在或已失效', '提示').then(() => { location.href = 'https://zilingwj.github.io/sky/'; });
+          SkyAlert.show(msg.message || '房间不存在或已失效', '提示').then(() => { location.href = 'https://lydn.qzz.io:72/sky/'; });
           break;
         }
         // 刷屏禁言/频率提示：显示在聊天区（含剩余禁言时间），不朗读 TTS 避免频繁语音打扰
@@ -2091,7 +2091,7 @@ function connectWebSocket() {
         }
         SkyToast.error(msg.message);
         if (msg.code === 'ROOM_FULL') {
-          location.href = 'https://zilingwj.github.io/sky/';
+          location.href = 'https://lydn.qzz.io:72/sky/';
         }
         break;
     }
@@ -2107,7 +2107,7 @@ function connectWebSocket() {
     if (window._isSoftRefreshing) return;
     if (e.code !== 1000 && e.code !== 1001) {
       showWarning('服务器连接已断开', '连接意外中断，请刷新页面重试');
-       location.href = 'https://zilingwj.github.io/sky/';
+       location.href = 'https://lydn.qzz.io:72/sky/';
     }
   };
   
@@ -2361,7 +2361,7 @@ function leaveRoom() {
   remoteScreenStreams.clear();
   remoteCameraStreams.clear();
   
-  window.history.back() || (location.href = 'https://zilingwj.github.io/sky/');
+  window.history.back() || (location.href = 'https://lydn.qzz.io:72/sky/');
 }
 
 function send(msg) {
