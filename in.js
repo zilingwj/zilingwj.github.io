@@ -1,5 +1,5 @@
         const siteMap = {
-            sky: 'https://zilingwj.github.io/sky/',
+            sky: 'https://lydn.qzz.io:72/sky/',
             lx: 'https://zilingwj.github.io/music/#',
             mdl: 'https://zilingwj.github.io/music/',
             luy: 'https://zilingwj.github.io/tools/luyin.html',
@@ -26,7 +26,7 @@
             md: 'https://zilingwj.github.io/tools/md.html',
             se: 'https://zilingwj.github.io/tools/share.html',
             sc: 'https://zilingwj.github.io/tools/sc/',
-            ai: 'https://zilingwj.github.io/ai/',
+            ai: 'https://lydn.qzz.io:72/ai/',
             clph: 'https://zilingwj.github.io/photo/',
             clpha: 'https://zilingwj.github.io/photo/admin.html',
             zm: 'https://zilingwj.github.io/tools/zm/',
