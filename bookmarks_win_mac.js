@@ -13,7 +13,7 @@ const bookmarks = [
     {
         id: 4,
         title: 'music-download',
-        url: 'https://zilingwj.github.io/music/',
+        url: 'https://lydn.qzz.io:72/music/',
         desc: '音乐批量搜索下载工具',
         icon: '<img src="https://zilingwj.github.io/icon/icon.png"></img>',
         category: 'music',
