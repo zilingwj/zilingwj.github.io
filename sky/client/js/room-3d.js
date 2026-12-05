@@ -1430,7 +1430,7 @@ function connectWebSocket() {
           try { window._isLeaving = true; window._isSoftRefreshing = true; } catch (e) { /* ignore */ }
           try { send({ type: 'leave' }); } catch (e) { /* ignore */ }
           try { if (ws) ws.close(1000); } catch (e) { /* ignore */ }
-          setTimeout(() => { window.location.replace('https://zilingwj.github.io/sky/'); }, 300);
+          setTimeout(() => { window.location.replace('https://lydn.qzz.io:72/sky/'); }, 300);
         };
         if (window.SkyAlert && SkyAlert.show) {
           SkyAlert.show('房间类型已变更为「' + typeName + '」，请重新进入房间。', '房间类型已变更').then(backToLobby);
@@ -2521,7 +2521,7 @@ function leaveRoom() {
 }
 
 function goBack() {
-  const lobby = 'https://zilingwj.github.io/sky/';
+  const lobby = 'https://lydn.qzz.io:72/sky/';
   if (document.referrer) {
     window.history.back();
     setTimeout(() => { window.location.href = lobby; }, 1000);
